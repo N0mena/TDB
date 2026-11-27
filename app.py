@@ -329,8 +329,7 @@ months = list(st.session_state.hist.index)
 month = st.sidebar.selectbox("Période", months, index=len(months) - 1)
 cur, prev = current(month)
 st.sidebar.divider()
-st.sidebar.caption("⚠️ Valeurs réalisées fictives et cibles hypothétiques (devoir §3.4 à §3.6). "
-                   "À remplacer par les données réelles dans l'onglet « Données ».")
+st.sidebar.caption("Merci de votre visite!")
 
 # ----------------------------------------------------------------------------- pages
 if page == "Synthèse":
